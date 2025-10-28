@@ -117,7 +117,7 @@ session_start();
 <body>
 
   <div class="register-container">
-    <img src="images/logo.png" alt="Logo" class="logo">
+    <img src="assets/images/register.png" alt="Logo" class="logo">
     <h2>Create Account ✨</h2>
 
     <form method="POST">
