@@ -149,7 +149,13 @@ session_start();
         $password = $_POST['password'];
 
         $result = mysqli_query($conn, "SELECT * FROM users WHERE email='$email'");
-        $row = mysqli_fetch_assoc($result);
+
+if (!$result) {
+    die("❌ Query failed: " . mysqli_error($conn));
+}
+
+$row = mysqli_fetch_assoc($result);
+
 
         if ($row && password_verify($password, $row['password'])) {
           $_SESSION['user_id'] = $row['id'];
